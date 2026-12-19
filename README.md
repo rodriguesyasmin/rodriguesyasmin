@@ -83,19 +83,6 @@ I enjoy connecting APIs, experimenting with large language models, and designing
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=rodriguesyasmin&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5EEAD4&icon_color=5EEAD4&text_color=C9D1D9" alt="GitHub Statistics"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodriguesyasmin&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=5EEAD4&text_color=C9D1D9" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=rodriguesyasmin&theme=tokyonight&hide_border=true&background=0D1117&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4" alt="GitHub Streak"/>
-
-</div>
 
 ---
 
@@ -121,9 +108,7 @@ I enjoy connecting APIs, experimenting with large language models, and designing
 
 </div>
 
-<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=rodriguesyasmin&label=PROFILE+VIEWS&color=0D9488&style=for-the-badge" alt="Profile views"/>
 
 <br/><br/>
 
