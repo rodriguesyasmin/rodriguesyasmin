@@ -115,13 +115,11 @@ I enjoy connecting APIs, experimenting with large language models, and designing
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/rodriguesyasmin/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodriguesyasmin/)
 
-<a href="mailto:rodrigueesyasmin@hotmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rodrigueesyasmin@hotmail.com)
+
+</div>
 
 <br/><br/>
 
